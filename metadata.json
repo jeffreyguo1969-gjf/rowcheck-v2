@@ -1,0 +1,7 @@
+{
+  "name": "RowCheck - 赛艇打卡助手",
+  "description": "一个专业的赛艇运动打卡与团队排行应用，支持水面与陆地数据统计，并提供AI教练建议。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
